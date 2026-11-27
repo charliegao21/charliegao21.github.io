@@ -80,6 +80,7 @@ ul {
 
 .logo span {
     color: var(--accent);
+    margin-left: 0.6em;
 }
 
 .nav-links {

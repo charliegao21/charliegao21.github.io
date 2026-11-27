@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://unit19studio.com/sitemap.xml
+Sitemap: https://charlieg21.com/sitemap.xml
