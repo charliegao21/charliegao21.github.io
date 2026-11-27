@@ -500,3 +500,13 @@ ul {
         width: 100%;
     }
 }
+
+.logo a {
+    display: inline-flex;
+    align-items: center;
+}
+
+.logo-mark {
+    border-radius: 8px;
+    margin-right: 10px;
+}
